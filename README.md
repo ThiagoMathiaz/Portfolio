@@ -1,3 +1,13 @@
+# Thiago Mathiaz — Portfolio
+
+**Live site:** https://thiagomathiaz.github.io/Portfolio/
+
+This repository contains my smart contract security portfolio. It is a static site built with HTML and CSS, published with GitHub Pages.
+
+To preview locally, open `index.html` or run `python3 -m http.server 8000` and visit http://localhost:8000.
+
+---
+
 <h1 align="center">🕵️‍♀️ Thiago Mathiaz</h1>
 
 <p align="center">
